@@ -796,79 +796,79 @@
  },
  {
   "no": 831,
-  "name": "风云足球",
+  "name": "风云足球（外部源）",
   "group": "央视数字",
   "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
  },
  {
   "no": 832,
-  "name": "央视台球",
+  "name": "央视台球（外部源）",
   "group": "央视数字",
   "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub"
  },
  {
   "no": 833,
-  "name": "高尔夫网球",
+  "name": "高尔夫网球（外部源）",
   "group": "央视数字",
   "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub"
  },
  {
   "no": 834,
-  "name": "世界地理",
+  "name": "世界地理（外部源）",
   "group": "央视数字",
   "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub"
  },
  {
   "no": 835,
-  "name": "风云音乐",
+  "name": "风云音乐（外部源）",
   "group": "央视数字",
   "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
  },
  {
   "no": 841,
-  "name": "beIN体育",
+  "name": "beIN体育（外部源）",
   "group": "国际体育",
   "url": "https://bein-xtra-bein.amagi.tv/playlistR1080p.m3u8"
  },
  {
   "no": 842,
-  "name": "网球国际频道",
+  "name": "网球国际频道（外部源）",
   "group": "国际体育",
   "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8"
  },
  {
   "no": 843,
-  "name": "NHL冰球",
+  "name": "NHL冰球（外部源）",
   "group": "国际体育",
   "url": "https://nhl-firetv.amagi.tv/playlist1080p.m3u8"
  },
  {
   "no": 844,
-  "name": "FloRacing赛车",
+  "name": "FloRacing赛车（外部源）",
   "group": "国际体育",
   "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/1080p-cc/index.m3u8"
  },
  {
   "no": 845,
-  "name": "极限运动WOF",
+  "name": "极限运动WOF（外部源）",
   "group": "国际体育",
   "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/1080p-en/index.m3u8"
  },
  {
   "no": 846,
-  "name": "CGTN外语纪录",
+  "name": "CGTN外语纪录（外部源）",
   "group": "国际新闻",
   "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8"
  },
  {
   "no": 847,
-  "name": "Documentary+纪录",
+  "name": "Documentary+纪录（外部源）",
   "group": "生活纪录",
   "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8"
  },
  {
   "no": 848,
-  "name": "InTravel旅游",
+  "name": "InTravel旅游（外部源）",
   "group": "生活纪录",
   "url": "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8"
  }

@@ -1,0 +1,27 @@
+#EXTM3U url-tvg="https://cdn.jsdmirror.com/gh/CCSH/IPTV@main/e.xml" x-tvg-url="https://cdn.jsdmirror.com/gh/CCSH/IPTV@main/e.xml"
+#EXTINF:-1 tvg-name="风云足球" group-title="球类竞技",风云足球
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="央视台球" group-title="球类竞技",央视台球
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="高尔夫网球" group-title="球类竞技",高尔夫网球
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="网球国际频道" group-title="球类竞技",网球国际频道
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
+#EXTINF:-1 tvg-name="beIN体育" group-title="球类竞技",beIN体育
+https://bein-xtra-bein.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 tvg-name="NHL冰球" group-title="球类竞技",NHL冰球
+https://nhl-firetv.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-name="FloRacing赛车" group-title="赛车极限",FloRacing赛车
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-name="极限运动WOF" group-title="赛车极限",极限运动WOF
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/1080p-en/index.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="纪录地理",世界地理
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CGTN外语纪录" group-title="纪录地理",CGTN外语纪录
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-name="Documentary+纪录" group-title="纪录地理",Documentary+纪录
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="风云音乐" group-title="音乐旅游",风云音乐
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="InTravel旅游" group-title="音乐旅游",InTravel旅游
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
