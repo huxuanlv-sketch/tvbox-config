@@ -726,205 +726,23 @@
   "url": "http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236915/1247761878.smil/index.m3u8?fmt=ts2hls"
  },
  {
-  "no": 2001,
-  "name": "TVB Plus(J2)",
-  "group": "香港澳门",
-  "url": "https://cdn3.indevs.in/stream/tvb/tvbp/",
-  "alt_urls": []
- },
- {
-  "no": 2002,
+  "no": 801,
   "name": "明珠台",
   "group": "香港澳门",
-  "url": "http://r.jdshipin.com/ZQ4kN",
-  "alt_urls": []
- },
- {
-  "no": 2003,
-  "name": "香港国际财经台",
-  "group": "香港澳门",
-  "url": "https://epg.pw/stream/d7d42738d28d82242956de378400f29c137bb4844173f1517b19bad0dd5c95d5.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2004,
-  "name": "香港有线新闻台",
-  "group": "香港澳门",
-  "url": "http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8",
+  "url": "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
   "alt_urls": [
-   "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u"
+   "http://120.198.84.146:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
-  "no": 2005,
-  "name": "香港卫视",
+  "no": 802,
+  "name": "RTHK港台31",
   "group": "香港澳门",
-  "url": "https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8",
-  "alt_urls": []
+  "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
  },
  {
-  "no": 2006,
-  "name": "凤凰香港台",
-  "group": "香港澳门",
-  "url": "https://epg.pw/stream/27b49ba568efc8dcc9af6a79ec06ffd4a2e354e3e2060143be83fca695edf46e.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2101,
-  "name": "TVBS新闻台",
-  "group": "台湾精选",
-  "url": "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2102,
-  "name": "TVBS亚洲台",
-  "group": "台湾精选",
-  "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2103,
-  "name": "东森新闻台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/d91376ed07fba14fec3772dd7bfcc266f213294ded9193f751afb3e7ca95f573.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2104,
-  "name": "东森综合台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/d8efe6bedc4a8852aafaf7f5e2c0f72096e12f314da5ce617922dd6802352486.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2105,
-  "name": "东森财经台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/c4452be892906f85b59ac80ba36d1924380e404a65012937dc589180fd84ebe2.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2106,
-  "name": "东森戏剧台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/5dc124caeeb73ea07e5542cca877600b90f87a42e72b579e267528c3411b073f.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2107,
-  "name": "东森超视台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/399d56f2f9e2d86aca7f158f518a9cdbe9b672cf3ad82813361922e06eaf4abe.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2108,
-  "name": "三立台湾台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/79a263b6160e568f6d3cd91417334e5b08f1638bf5990da99c65d94589d35fb7.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2109,
-  "name": "台湾民视台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/446ff2630964ca5ddcb9f9cb6d4e1a5f2ca1dca875b2a4e1c462b9e5cf83b77d.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2110,
-  "name": "台湾华视台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2111,
-  "name": "台湾中视台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dcf656bc.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2112,
-  "name": "台湾公视台",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2113,
-  "name": "台湾寰宇新闻",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/eed37c9d7d82dc884bdfa04703da80f8bdb4e9910fbd2b396c8f72fb66093c75.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2114,
-  "name": "台湾年代much",
-  "group": "台湾精选",
-  "url": "https://epg.pw/stream/811e09d2c2770631c5621144d8e610cfa14a4b55154ca84556b5dab9b5c49317.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2201,
-  "name": "纬来体育台",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/65161be2ecd7c7b2e054dbac30922b2673b4eff6497b77c71bb81215aa826cc4.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2202,
-  "name": "纬来综合台",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/03ebc1a8a33908af343e09da79d9d8d08246222c793931c98184be5818a788a1.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2203,
-  "name": "博斯运动2台",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/f8e9fc9a8c76935a58f6c9295462febadcc2e06471bc7634a6cd4d7fe5a12b14.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2204,
-  "name": "博斯魅力台",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/440e2c0585ce62fd999454df8770aef94a3631ed4dbb1036be6a191ce879d581.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2205,
-  "name": "东森幼幼台(少儿)",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/de717f629316508933939cc9d90e62b3a86d6377aff1ca390e1717e68c960eb4.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2206,
-  "name": "动物星球",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/0e38a2ff528e933b9a9dc37acf08f88b9ac4c118cdbba4adac0517303612645e.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2207,
-  "name": "国家地理(野生)",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/936ec911ca3a23631c8e822081ca3fe8f0e1a93bac068f4db5eaa005b2fccba7.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2208,
-  "name": "八大综合台",
-  "group": "港台文体",
-  "url": "https://epg.pw/stream/adb797f4658363759c5a408dfec1e091e7cfe712fe04afaa3b8d7670efef57e1.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2301,
+  "no": 811,
   "name": "CNN国际新闻",
   "group": "国际新闻",
   "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8",
@@ -933,53 +751,31 @@
   ]
  },
  {
-  "no": 2302,
-  "name": "BBC世界新闻",
+  "no": 812,
+  "name": "CGTN英文频道",
   "group": "国际新闻",
-  "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
-  "alt_urls": [
-   "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8"
-  ]
+  "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
  },
  {
-  "no": 2303,
-  "name": "英国天空新闻",
-  "group": "国际新闻",
-  "url": "https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8",
-  "alt_urls": []
- },
- {
-  "no": 2304,
+  "no": 813,
   "name": "半岛电视台(英文)",
   "group": "国际新闻",
-  "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
-  "alt_urls": []
+  "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
  },
  {
-  "no": 2305,
+  "no": 814,
   "name": "德国之声DW(英文)",
   "group": "国际新闻",
-  "url": "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
-  "alt_urls": []
+  "url": "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8"
  },
  {
-  "no": 2306,
+  "no": 815,
   "name": "新加坡CNA亚洲新闻",
   "group": "国际新闻",
-  "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
-  "alt_urls": []
+  "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
  },
  {
-  "no": 2307,
-  "name": "澳洲ABC新闻",
-  "group": "国际新闻",
-  "url": "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8",
-  "alt_urls": [
-   "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8"
-  ]
- },
- {
-  "no": 2401,
+  "no": 821,
   "name": "日本NHK World",
   "group": "日韩精选",
   "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8",
@@ -988,7 +784,7 @@
   ]
  },
  {
-  "no": 2402,
+  "no": 822,
   "name": "韩国阿里郎TV",
   "group": "日韩精选",
   "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
