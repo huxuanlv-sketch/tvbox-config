@@ -736,12 +736,6 @@
   ]
  },
  {
-  "no": 802,
-  "name": "RTHK港台31",
-  "group": "香港澳门",
-  "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
- },
- {
   "no": 811,
   "name": "CNN国际新闻",
   "group": "国际新闻",
