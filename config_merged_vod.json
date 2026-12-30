@@ -213,7 +213,7 @@
       "name": "🧊魔方4K(新)",
       "type": 3,
       "api": "csp_Mofang4K",
-      "searchable": 1,
+      "searchable": 0,
       "changeable": 1
     },
     {
@@ -221,7 +221,7 @@
       "name": "📺官方聚合(新)",
       "type": 3,
       "api": "csp_CyWuPingTai",
-      "searchable": 1,
+      "searchable": 0,
       "changeable": 1
     },
     {
@@ -229,7 +229,7 @@
       "name": "⚡秒看4K(新)",
       "type": 3,
       "api": "csp_MiaoKan4K",
-      "searchable": 1,
+      "searchable": 0,
       "changeable": 1
     },
     {
