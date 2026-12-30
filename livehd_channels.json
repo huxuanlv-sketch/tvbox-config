@@ -729,10 +729,18 @@
   "no": 801,
   "name": "明珠台",
   "group": "香港澳门",
-  "url": "http://120.198.84.146:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "url": "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
   "alt_urls": [
-   "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0"
+  ]
+ },
+ {
+  "no": 802,
+  "name": "凤凰中文台",
+  "group": "香港澳门",
+  "url": "http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "alt_urls": [
+   "http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -784,24 +792,6 @@
   "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
   "alt_urls": [
    "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8"
-  ]
- },
- {
-  "no": 816,
-  "name": "凤凰测试A",
-  "group": "香港澳门",
-  "url": "http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "alt_urls": [
-   "http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0"
-  ]
- },
- {
-  "no": 817,
-  "name": "凤凰测试B",
-  "group": "香港澳门",
-  "url": "http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "alt_urls": [
-   "http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  }
 ]
