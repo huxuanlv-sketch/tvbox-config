@@ -43,8 +43,28 @@ except Exception:
 
 ON_GITHUB_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
-# 可维护的直播列表指向 main 分支可变地址（云端每次更新后会调用 purge.jsdelivr.net 刷新缓存）
-MUTABLE_LIVE_TXT = "https://testingcf.jsdelivr.net/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt"
+# 订阅配置与直播列表均使用 GitHub Pages 直接托管 main 分支（国内实测 0.2~0.5s，每次推送自动部署更新，不依赖第三方清缓存）
+PAGES_BASE = "https://huxuanlv-sketch.github.io/tvbox-config"
+MUTABLE_LIVE_TXT = PAGES_BASE + "/live_ysc_unified.txt"
+
+# 干净的中文备选源命名池（避免从种子配置带来乱码或域名拼音烂名字）
+CLEAN_LABEL_POOL = [
+    "优选高清", "蓝光云源", "极速影视", "纯净点播", "高清云播",
+    "极速优选", "蓝光影院", "纯净影视", "高清优选", "极速云源",
+]
+
+
+def is_clean_cn_label(lbl):
+    if not lbl:
+        return False
+    cn = len(re.findall(r"[\u4e00-\u9fa5]", lbl))
+    en = len(re.findall(r"[A-Za-z]", lbl))
+    if cn < 2:
+        return False
+    # 拒绝 apilsbzy 这类域名拼音乱码，允许 CK资源、360资源 这类短字母
+    if en > 3:
+        return False
+    return True
 RAW_BASE = "https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/"
 MIRROR_BASE = "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/"
 
@@ -136,15 +156,23 @@ def norm_api(api):
 def clean_label(raw_name, api):
     s = str(raw_name or "").strip()
     s = re.split(r"[┃|【\(\（]", s)[0].strip()
-    # 去掉开头的emoji/符号，保留中文或简短英文
     s_clean = re.sub(r"^[^\u4e00-\u9fa5A-Za-z0-9]+", "", s)
     if any(k in s_clean for k in BAD_LABEL_KEYS):
         return None
-    if re.search(r"[\u4e00-\u9fa5]", s_clean) and 2 <= len(s_clean) <= 10 and "http" not in s_clean.lower() and "qq" not in s_clean.lower():
+    if is_clean_cn_label(s_clean) and "http" not in s_clean.lower() and "qq" not in s_clean.lower():
         return s_clean
-    dom = re.search(r"https?://([^/:]+)", api)
-    tag = dom.group(1).split(".")[0][:8] if dom else "auto"
-    return f"云播{tag}"
+    return None
+
+
+def next_clean_label(used_names):
+    for cand in CLEAN_LABEL_POOL:
+        if cand not in used_names:
+            return cand
+    for i in range(2, 30):
+        cand = f"{CLEAN_LABEL_POOL[i % len(CLEAN_LABEL_POOL)]}{i}"
+        if cand not in used_names:
+            return cand
+    return f"优选云源{hashlib.md5(str(time.time()).encode()).hexdigest()[:4]}"
 
 
 def maccms_health(api, timeout=10):
@@ -315,8 +343,8 @@ def harvest_new_candidates(existing_apis, pool):
             if not a or a in existing_apis:
                 continue
             lbl = clean_label(s.get("name", ""), a)
-            if lbl and a not in found:
-                found[a] = lbl
+            if a not in found:
+                found[a] = lbl  # None 也可以，后续统一分配干净中文名
     items = list(found.items())[:45]
     log(f"harvest: testing {len(items)} newly collected candidate APIs from feeds...")
     good = []
@@ -337,11 +365,16 @@ def maintain_vod(cfg, status):
 
     t1_sites = [s for s in sites if s.get("type") == 1]
     with concurrent.futures.ThreadPoolExecutor(16) as ex:
-        res = list(ex.map(lambda s: maccms_health(str(s.get("api")))[0], t1_sites))
-    health_map = {str(s.get("api")): ok for s, ok in zip(t1_sites, res)}
-    for s, ok in zip(t1_sites, res):
+        raw_res = list(ex.map(lambda s: maccms_health(str(s.get("api"))), t1_sites))
+    health_map = {}
+    reason_map = {}
+    for s, (ok, reason) in zip(t1_sites, raw_res):
+        health_map[str(s.get("api"))] = ok
+        reason_map[str(s.get("api"))] = reason
+    for s, (ok, reason) in zip(t1_sites, raw_res):
         tag = "OK" if ok is True else ("BAD" if ok is False else "UNKNOWN(skip)")
-        log(f"vod current: {tag} {s.get('name')} ({s.get('api')})")
+        extra = " (m3u8 overseas geo-block, keep on cloud)" if (ON_GITHUB_ACTIONS and reason == "m3u8 unreachable") else f" ({reason})"
+        log(f"vod current: {tag} {s.get('name')} {extra} ({s.get('api')})")
 
     # 加载候选池
     pool = []
@@ -359,8 +392,18 @@ def maintain_vod(cfg, status):
     log(f"pool candidates tested: {sum(pool_ok.values())}/{len(pool_ok)} healthy")
 
     # 熔断保护：现有自动搜源几乎全灭且池子也没测出健康源 -> 判定为运行环境网络故障，放弃修改
+    def is_truly_bad(api_str):
+        ok = health_map.get(api_str)
+        rsn = reason_map.get(api_str, "")
+        if ok is True or ok is None:
+            return False
+        if ON_GITHUB_ACTIONS and rsn == "m3u8 unreachable":
+            # 海外服务器拉不到国内m3u8多为地域限制，绝不能据此洗掉国内好源
+            return False
+        return True
+
     auto_t1 = [s for s in t1_sites if s.get("searchable") == 1]
-    confirmed_bad = [s for s in auto_t1 if health_map.get(str(s.get("api"))) is False]
+    confirmed_bad = [s for s in auto_t1 if is_truly_bad(str(s.get("api")))]
     pool_true_cnt = sum(1 for v in pool_ok.values() if v is True)
     if auto_t1 and len(confirmed_bad) / len(auto_t1) > 0.7 and pool_true_cnt < 3:
         log("CIRCUIT BREAKER (vod): >70% sources confirmed-bad and pool lacks healthy backups -> skip vod changes")
@@ -370,7 +413,7 @@ def maintain_vod(cfg, status):
     # 1) 明确判定失效（confirmed BAD，非不确定）的自动搜 type=1 才降级为手动
     demoted = []
     for s in auto_t1:
-        if health_map.get(str(s.get("api"))) is False:
+        if is_truly_bad(str(s.get("api"))):
             s["searchable"] = 0
             demoted.append(s.get("name"))
 
@@ -404,7 +447,10 @@ def maintain_vod(cfg, status):
                 pool_candidates_ok.append(p)
         for p in pool_candidates_ok[:need]:
             api = p["api"]
-            lbl = p.get("label") or clean_label("", api)
+            lbl = clean_label(p.get("label") or "", api)
+            existing_names = {str(s.get("name")) for s in sites}
+            if not lbl:
+                lbl = next_clean_label(existing_names)
             new_site = {
                 "key": "auto_" + hashlib.md5(api.encode()).hexdigest()[:10],
                 "name": lbl,
@@ -436,8 +482,9 @@ def maintain_vod(cfg, status):
     # 清理 labels：对新增源确保 name 干净；原有源名称不动
     for s in sites:
         if str(s.get("key", "")).startswith("auto_"):
-            if any(k in str(s.get("name", "")) for k in BAD_LABEL_KEYS):
-                s["name"] = clean_label("", str(s.get("api")))
+            nm = str(s.get("name", ""))
+            if any(k in nm for k in BAD_LABEL_KEYS) or nm.startswith("云播") and len(nm) > 3 and any(ch.isascii() and ch.isalpha() for ch in nm[2:]):
+                s["name"] = next_clean_label({str(x.get("name")) for x in sites})
 
     cfg["sites"] = sites
     status["vod"] = {
