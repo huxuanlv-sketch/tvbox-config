@@ -27,7 +27,7 @@
       "name": "✨星光4K[直连]",
       "type": 1,
       "api": "https://xkykmovie.com/api/maccms",
-      "searchable": 1,
+      "searchable": 0,
       "changeable": 1,
       "style": {
         "type": "rect",
@@ -112,7 +112,7 @@
       "name": "♾无尽资源",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "searchable": 1,
+      "searchable": 0,
       "changeable": 1,
       "style": {
         "type": "rect",
@@ -295,6 +295,22 @@
       "api": "csp_GZ",
       "searchable": 0,
       "changeable": 1
+    },
+    {
+      "key": "auto_bfe3ee93fb",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "auto_8f9fc4266f",
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "changeable": 1
     }
   ],
   "parses": [
@@ -362,7 +378,7 @@
   "lives": [
     {
       "name": "综合直播大全(分类同菜单切换)",
-      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@cc53331a3f94e93676a82e39e9e57ff6e8d56e0d/live_ysc_unified.txt",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt",
       "type": 0
     },
     {
