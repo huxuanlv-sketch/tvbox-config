@@ -1,21 +1,9 @@
 {
-  "run_at_utc": "2026-12-31T02:49:24.364454+00:00",
-  "vod": {
-    "demoted": [],
-    "promoted": [
-      "光速资源",
-      "量子"
-    ],
-    "active_t1_auto": 9,
-    "total_auto_search": 11,
-    "pool_size": 8
-  },
+  "run_at_utc": "2026-12-31T02:50:59.874094+00:00",
   "live": {
-    "skipped": false,
-    "total_channels": 128,
-    "changed_channels": 0,
-    "channels_without_verified_line": 0,
-    "file_updated": false
+    "skipped": true,
+    "healthy": 127,
+    "total": 226
   },
-  "elapsed_seconds": 32.1
+  "elapsed_seconds": 133.4
 }
