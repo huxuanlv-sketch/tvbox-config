@@ -1,18 +1,29 @@
 {
-  "run_at_utc": "2026-12-31T03:00:50.468110+00:00",
+  "run_at_utc": "2026-12-31T03:04:04.584168+00:00",
   "vod": {
-    "demoted": [],
-    "promoted": [],
+    "demoted": [
+      "🚀巨量资源",
+      "🔍百度资源",
+      "🎞U酷资源",
+      "⚡速播高清",
+      "💎豪华资源",
+      "光速资源"
+    ],
+    "promoted": [
+      "云播www",
+      "云播apilsbzy",
+      "云播slapibf",
+      "云播155api",
+      "CK资源",
+      "玉兔采集"
+    ],
     "active_t1_auto": 9,
     "total_auto_search": 11,
     "pool_size": 16
   },
   "live": {
-    "skipped": false,
-    "total_channels": 128,
-    "changed_channels": 0,
-    "channels_without_verified_line": 7,
-    "file_updated": false
+    "skipped": true,
+    "reason": "overseas_runner_keep_curated_live"
   },
-  "elapsed_seconds": 122.4
+  "elapsed_seconds": 49.8
 }
