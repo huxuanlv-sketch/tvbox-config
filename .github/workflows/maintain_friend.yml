@@ -2,7 +2,6 @@ name: Maintain Friend TVBox Config
 
 on:
   schedule:
-    # Run every 6 hours at minute 17 UTC (avoid top-of-hour congestion)
     - cron: '17 */6 * * *'
   workflow_dispatch:
 
@@ -26,10 +25,13 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install curl_cffi (Chrome TLS fingerprint)
+        run: pip install -q curl_cffi
+
       - name: Run auto maintenance script
         run: python -u scripts/auto_maintain_friend.py
 
-      - name: Commit and push if changed
+      - name: Commit, push and purge CDN cache if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -39,4 +41,7 @@ jobs:
           else
             git commit -m "chore(auto-maintain): refresh healthy vod sources and live lines"
             git push origin HEAD:main
+            sleep 5
+            curl -s "https://purge.jsdelivr.net/gh/huxuanlv-sketch/tvbox-config@main/config_friend_v1.json"
+            curl -s "https://purge.jsdelivr.net/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt"
           fi

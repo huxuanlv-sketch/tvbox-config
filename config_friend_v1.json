@@ -378,7 +378,7 @@
   "lives": [
     {
       "name": "综合直播大全(分类同菜单切换)",
-      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt",
+      "url": "https://testingcf.jsdelivr.net/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt",
       "type": 0
     },
     {

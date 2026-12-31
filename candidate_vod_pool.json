@@ -30,5 +30,37 @@
   {
     "api": "https://apibfzy.com/api.php/provide/vod",
     "label": "风暴资源"
+  },
+  {
+    "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/seaxml/",
+    "label": "云播www"
+  },
+  {
+    "api": "https://apilsbzy1.com/api.php/provide/vod",
+    "label": "云播apilsbzy"
+  },
+  {
+    "api": "https://slapibf.com/api.php/provide/vod",
+    "label": "云播slapibf"
+  },
+  {
+    "api": "https://155api.com/api.php/provide/vod",
+    "label": "云播155api"
+  },
+  {
+    "api": "https://ckzy.me/api.php/provide/vod/",
+    "label": "CK资源"
+  },
+  {
+    "api": "https://apiyutu.com/api.php/provide/vod/",
+    "label": "玉兔采集"
+  },
+  {
+    "api": "https://155api.com/api.php/provide/vod/",
+    "label": "155采集"
+  },
+  {
+    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+    "label": "红牛资源"
   }
 ]

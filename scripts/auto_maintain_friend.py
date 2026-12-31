@@ -33,8 +33,18 @@ STATUS_PATH = os.path.join(ROOT, "maintenance_status.json")
 
 CURL = shutil.which("curl.exe") or shutil.which("curl") or "curl"
 
-# 可维护的直播默认列表必须跟 main 分支走（jsdmirror 缓存约5分钟）
-MUTABLE_LIVE_TXT = "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt"
+# Prefer Chrome TLS fingerprint via curl_cffi to avoid Cloudflare bot blocks (installed in GitHub Actions)
+try:
+    from curl_cffi import requests as cffi_requests
+    HAS_CFFI = True
+except Exception:
+    cffi_requests = None
+    HAS_CFFI = False
+
+ON_GITHUB_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
+
+# 可维护的直播列表指向 main 分支可变地址（云端每次更新后会调用 purge.jsdelivr.net 刷新缓存）
+MUTABLE_LIVE_TXT = "https://testingcf.jsdelivr.net/gh/huxuanlv-sketch/tvbox-config@main/live_ysc_unified.txt"
 RAW_BASE = "https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/"
 MIRROR_BASE = "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/"
 
@@ -78,6 +88,13 @@ def http_get(url, timeout=12, prefer_mirror=False, ua="Mozilla/5.0 (Linux; Andro
         if url.startswith("https://raw.githubusercontent.com/") or "jsdmirror" in url:
             urls.append(mirror_of(url))
     for u in urls:
+        if HAS_CFFI and not prefer_mirror:
+            try:
+                r = cffi_requests.get(u, impersonate="chrome120", timeout=timeout, allow_redirects=True, verify=False)
+                if r.status_code == 200 and r.content:
+                    return r.content
+            except Exception:
+                pass
         try:
             cmd = [CURL, "-s", "-k", "-L", "--max-time", str(timeout), "-A", ua, u]
             p = subprocess.run(cmd, capture_output=True, timeout=timeout + 5)
@@ -131,16 +148,20 @@ def clean_label(raw_name, api):
 
 
 def maccms_health(api, timeout=10):
-    """两步测试：搜索西游记 -> 详情页取m3u8 -> m3u8拉通。返回 (ok, reason)"""
+    """返回三态：True=实测健康可播；False=明确判定不好用（空结果/搜不到西游记/无m3u8播放地址/m3u8确实打不开）；None=网络或CF拦截不确定，绝不当死源误杀。"""
     sep = "&" if "?" in api else "?"
     su = api + sep + "wd=" + urllib.parse.quote("西游记") + "&pg=1"
-    d = parse_json_loose(http_get(su, timeout=timeout, ua="okhttp/3.15"))
+    raw_s = http_get(su, timeout=timeout)
+    d = parse_json_loose(raw_s)
     if not d:
-        return False, "search json fail"
+        # 非JSON可能是CF拦截或网络抖动：重试一次仍非JSON -> 不确定(None)，不误杀
+        time.sleep(1)
+        d = parse_json_loose(http_get(su, timeout=timeout))
+    if not d:
+        return None, "search non-json/ambiguous"
     lst = d.get("list")
     if not isinstance(lst, list) or not lst:
         return False, "empty list"
-    # 相关性检查：前5个标题里至少有一个带“西游”（过滤纯噪音站）
     names = [str(x.get("vod_name", "")) for x in lst[:5] if isinstance(x, dict)]
     if names and not any("西游" in n for n in names):
         return False, "irrelevant search"
@@ -152,9 +173,9 @@ def maccms_health(api, timeout=10):
     if vid is None:
         return False, "no vod_id"
     du = api + sep + "ac=detail&ids=" + str(vid)
-    dd = parse_json_loose(http_get(du, timeout=timeout, ua="okhttp/3.15"))
+    dd = parse_json_loose(http_get(du, timeout=timeout))
     if not dd or not dd.get("list"):
-        return False, "detail fail"
+        return None, "detail ambiguous"
     m3u = None
     for item in dd["list"][:2]:
         pu = item.get("vod_play_url") or ""
@@ -170,10 +191,14 @@ def maccms_health(api, timeout=10):
             break
     if not m3u:
         return False, "no m3u8 url"
-    body = http_get(m3u, timeout=timeout, ua="okhttp/3.15")
-    if b"#EXTM3U" not in body[:4000]:
-        return False, "m3u8 unreachable"
-    return True, "ok"
+    body = http_get(m3u, timeout=timeout)
+    if b"#EXTM3U" in body[:4000]:
+        return True, "ok"
+    # m3u8 拉不到再做一次独立复查，排除单点抖动
+    body2 = http_get(m3u, timeout=timeout)
+    if b"#EXTM3U" in body2[:4000]:
+        return True, "ok_retry"
+    return False, "m3u8 unreachable"
 
 
 def live_url_ok(u, timeout=10):
@@ -298,7 +323,7 @@ def harvest_new_candidates(existing_apis, pool):
     with concurrent.futures.ThreadPoolExecutor(20) as ex:
         oks = list(ex.map(lambda kv: maccms_health(kv[0])[0], items))
     for (a, lbl), ok in zip(items, oks):
-        if ok:
+        if ok is True:
             good.append({"api": a, "label": lbl})
     return good
 
@@ -315,7 +340,8 @@ def maintain_vod(cfg, status):
         res = list(ex.map(lambda s: maccms_health(str(s.get("api")))[0], t1_sites))
     health_map = {str(s.get("api")): ok for s, ok in zip(t1_sites, res)}
     for s, ok in zip(t1_sites, res):
-        log(f"vod current: {'OK' if ok else 'BAD'} {s.get('name')} ({s.get('api')})")
+        tag = "OK" if ok is True else ("BAD" if ok is False else "UNKNOWN(skip)")
+        log(f"vod current: {tag} {s.get('name')} ({s.get('api')})")
 
     # 加载候选池
     pool = []
@@ -334,16 +360,17 @@ def maintain_vod(cfg, status):
 
     # 熔断保护：现有自动搜源几乎全灭且池子也没测出健康源 -> 判定为运行环境网络故障，放弃修改
     auto_t1 = [s for s in t1_sites if s.get("searchable") == 1]
-    auto_bad = sum(1 for s in auto_t1 if not health_map.get(str(s.get("api")), False))
-    healthy_pool_now = [p for p in pool if p.get("api") not in in_cfg_apis and (pool_ok.get(p["api"], False) or p.get("preverified", False))]
-    if auto_t1 and auto_bad / len(auto_t1) > 0.75 and sum(pool_ok.values()) < 3:
-        log("CIRCUIT BREAKER (vod): >75% current sources failed and pool check also failed -> skip vod changes")
+    confirmed_bad = [s for s in auto_t1 if health_map.get(str(s.get("api"))) is False]
+    pool_true_cnt = sum(1 for v in pool_ok.values() if v is True)
+    if auto_t1 and len(confirmed_bad) / len(auto_t1) > 0.7 and pool_true_cnt < 3:
+        log("CIRCUIT BREAKER (vod): >70% sources confirmed-bad and pool lacks healthy backups -> skip vod changes")
+        status["vod"] = {"skipped": True, "confirmed_bad": [s.get("name") for s in confirmed_bad]}
         return cfg, pool
 
-    # 1) 挂掉的自动搜 type=1 降级为手动
+    # 1) 明确判定失效（confirmed BAD，非不确定）的自动搜 type=1 才降级为手动
     demoted = []
     for s in auto_t1:
-        if not health_map.get(str(s.get("api")), False):
+        if health_map.get(str(s.get("api"))) is False:
             s["searchable"] = 0
             demoted.append(s.get("name"))
 
@@ -361,7 +388,7 @@ def maintain_vod(cfg, status):
         for s in sites:
             if need <= 0:
                 break
-            if s.get("type") == 1 and s.get("searchable") == 0 and health_map.get(str(s.get("api")), False):
+            if s.get("type") == 1 and s.get("searchable") == 0 and health_map.get(str(s.get("api"))) is True:
                 s["searchable"] = 1
                 promoted.append(s.get("name"))
                 need -= 1
@@ -372,8 +399,8 @@ def maintain_vod(cfg, status):
             na = norm_api(a) or a
             if na in used_apis_norm:
                 continue
-            ok = pool_ok.get(a, False)
-            if ok:
+            ok = pool_ok.get(a)
+            if ok is True:
                 pool_candidates_ok.append(p)
         for p in pool_candidates_ok[:need]:
             api = p["api"]
@@ -393,8 +420,8 @@ def maintain_vod(cfg, status):
             need -= 1
 
     # 3) 候选池补充（池内健康项少于18时自动从种子库抓新候选）
-    # 重新整理候选池：保留本轮测活通过或未测但历史保留的，剔除本轮明确挂掉的
-    tested_bad_apis = {p["api"] for p in to_test_pool if not pool_ok.get(p["api"], False)}
+    # pool 清理：只剔除明确 BAD 的，保留 UNKNOWN（可能是网络拦截）
+    tested_bad_apis = {p["api"] for p in to_test_pool if pool_ok.get(p["api"]) is False}
     new_pool = [p for p in pool if p["api"] not in tested_bad_apis][:50]
     existing_all = {str(s.get("api")) for s in sites} | {p["api"] for p in new_pool}
     if len(new_pool) < 30:
@@ -425,6 +452,9 @@ def maintain_vod(cfg, status):
 
 
 def maintain_live():
+    if ON_GITHUB_ACTIONS:
+        log("live: running on GitHub Actions (overseas runner). Live multi-line backups are curated from mainland broadband only -> skip live rewrite to avoid geo-block false negatives.")
+        return False, {"skipped": True, "reason": "overseas_runner_keep_curated_live"}
     txt = load_local_or_remote("live_ysc_unified.txt")
     groups = parse_live_txt(txt)
     all_channels = [ch for g in groups for ch in g["channels"]]
