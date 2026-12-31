@@ -8,28 +8,12 @@
     "label": "量子资源"
   },
   {
-    "api": "https://api.ffzyapi.com/api.php/provide/vod",
-    "label": "非凡"
-  },
-  {
-    "api": "https://apibfzy.com/api.php/provide/vod/",
-    "label": "暴風"
-  },
-  {
     "api": "https://api.apibdzy.com/api.php/provide/vod",
     "label": "百度"
   },
   {
     "api": "https://360zy.com/api.php/provide/vod",
     "label": "云播360zy"
-  },
-  {
-    "api": "https://api.guangsuapi.com/api.php/provide/vod",
-    "label": "光速资源"
-  },
-  {
-    "api": "https://apibfzy.com/api.php/provide/vod",
-    "label": "风暴资源"
   },
   {
     "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/seaxml/",
@@ -62,5 +46,29 @@
   {
     "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
     "label": "红牛资源"
+  },
+  {
+    "api": "http://91md.me/api.php/provide/vod/",
+    "label": null
+  },
+  {
+    "api": "http://apilj.com/api.php/provide/vod/at/ext/",
+    "label": null
+  },
+  {
+    "api": "http://fhapi9.com/api.php/provide/vod/",
+    "label": null
+  },
+  {
+    "api": "https://lbapi9.com/api.php/provide/vod/",
+    "label": null
+  },
+  {
+    "api": "http://madouse.la/api.php/provide/vod/",
+    "label": null
+  },
+  {
+    "api": "https://shayuapi.com/api.php/provide/vod/",
+    "label": "鲨鱼资源"
   }
 ]
