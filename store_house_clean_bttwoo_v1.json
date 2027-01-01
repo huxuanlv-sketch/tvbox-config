@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "干净点播+手动三选一直播(推荐)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@e99096a7d20fe8037ef459e7c275d5cd28627dcf/config_vod_clean_bttwoo.json"
+    },
+    {
+      "name": "原整合版(备用配置)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@2e7e711be8788105b5e06aff7d3bdd2fd930ce83/config_integrated.json"
+    }
+  ]
+}
