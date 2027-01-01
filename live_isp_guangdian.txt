@@ -17,7 +17,7 @@ CCTV-14 少儿,http://120.40.39.246:352/newlive/live/hls/15/live.m3u8
 CCTV-15 音乐,http://120.40.39.246:352/newlive/live/hls/16/live.m3u8#http://222.223.41.27:8888/hls/15/index.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232504/312776658.smil/index.m3u8?fmt=ts2hls
 CCTV-16 奥林匹克,http://183.129.255.66:8480/hls/17/index.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
 CCTV-17 农业农村,http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229762/117317448.smil/index.m3u8?fmt=ts2hls
-卫视精选,#genre#
+省台卫视台,#genre#
 浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228324/42329891.smil/index.m3u8?fmt=ts2hls
 浙江卫视 4K,https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 湖南卫视,http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
@@ -37,25 +37,61 @@ CCTV-17 农业农村,http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txi
 河南卫视,http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
 河北卫视,http://120.40.39.246:352/newlive/live/hls/24/live.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231270/235855194.smil/index.m3u8?fmt=ts2hls
 东南卫视,http://120.40.39.246:352/newlive/live/hls/19/live.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231261/235855022.smil/index.m3u8?fmt=ts2hls
-地方官方台,#genre#
+地方台,#genre#
 钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233005/396328815.smil/index.m3u8?fmt=ts2hls
 浙江经济生活,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233008/396328971.smil/index.m3u8?fmt=ts2hls
 浙江教科影视,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233002/396328931.smil/index.m3u8?fmt=ts2hls
-浙江影视娱乐,https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
 浙江民生休闲,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232996/396328848.smil/index.m3u8?fmt=ts2hls
 浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233052/396328936.smil/index.m3u8?fmt=ts2hls
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233011/396328929.smil/index.m3u8?fmt=ts2hls
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 温州新闻综合,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236599/1082207141.smil/index.m3u8?fmt=ts2hls
-港台精选,#genre#
+海外台,#genre#
 凤凰中文台,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB翡翠台,http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB明珠台,http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-国外频道,#genre#
 CGTN 英语新闻台,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master1080p.m3u8#https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 半岛英文台 Al Jazeera,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 TRT World 土耳其国际台,https://tv-trtworld.medya.trt.com.tr/master.m3u8#https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 CNA 亚洲新闻台(新加坡),https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 ABC News 澳洲新闻台,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 CGTN 纪录频道,https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+体育休闲台,#genre#
+CCTV16奥林匹克（外部源）,http://183.129.255.66:8480/hls/17/index.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
+风云足球（外部源）,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+广东体育（外部源）,http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
+高尔夫网球（外部源）,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+央视台球（外部源）,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+精品体育（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236300/index.m3u8
+睛彩竞技（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232629/357220554.smil/index.m3u8?fmt=ts2hls
+影视娱乐台,#genre#
+浙江影视娱乐,https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
+风云音乐（外部源）,http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+广东珠江（外部源）,http://120.238.94.82:9901/tsfile/live/1010_1.m3u8
+英超赛程,#genre#
+利兹联 vs 埃弗顿（01-02 04:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134418.m3u8
+布莱顿 vs 曼联（01-02 20:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134419.m3u8
+布伦特福德 vs 水晶宫（01-02 23:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134421.m3u8
+利物浦 vs 考文垂（01-02 23:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134422.m3u8
+诺丁汉森林 vs 富勒姆（01-02 23:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134423.m3u8
+桑德兰 vs 赫尔城（01-02 23:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134424.m3u8
+阿森纳 vs 伊普斯维奇（01-02 23:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134420.m3u8
+伯恩茅斯 vs 阿斯顿维拉（01-03 01:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134425.m3u8
+切尔西 vs 纽卡斯尔（01-03 22:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134426.m3u8
+曼城 vs 热刺（01-04 00:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134427.m3u8
+布莱顿 vs 伯恩茅斯（01-06 03:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134970.m3u8
+诺丁汉森林 vs 赫尔城（01-06 03:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134972.m3u8
+埃弗顿 vs 阿斯顿维拉（01-06 03:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134971.m3u8
+阿森纳 vs 布伦特福德（01-06 03:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134969.m3u8
+88直播,#genre#
+石家庄英励 vs 江苏南钢（01-01）,https://pul-tenm.gkykp.com/live/hd-zh-2-3959039.m3u8?txSecret=5db8bb53a2dc53ed28145a8c4278e41f&txTime=6B38DD60#https://pul-tenm.gkykp.com/live/hd-zh-2-3959039.m3u8?txSecret=e378fa5b5e1f018545adceccdd53f854&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/hd-zh-2-3959039.m3u8?txSecret=34ef9f60f174c7dd368e81442932feb8&txTime=6B38E468
+广东奥普特 vs 四川远达美乐（01-01）,https://pul-tenm.gkykp.com/live/sd-2-3959038.m3u8?txSecret=8c869a13b806fae05c5cb1e9736bcd3b&txTime=6B38DD60#https://pul-tenm.gkykp.com/live/sd-2-3959038.m3u8?txSecret=4f13d0b39310777a867f323c351fcb74&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/sd-2-3959038.m3u8?txSecret=e083aba21588a899b948377964ed3f71&txTime=6B38E468
+福建金篮 vs 陕西榆林天泽（01-01）,https://pul-tenm.gkykp.com/live/sd-2-3959036.m3u8?txSecret=55b0b6e3588516f2f01162efedba9f10&txTime=6B38DD60#https://pul-tenm.gkykp.com/live/sd-2-3959036.m3u8?txSecret=b5bbf1dde89e780f774ea388ff45b784&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/sd-2-3959036.m3u8?txSecret=3061cecf888878f7f1d3dc2554188c08&txTime=6B38E468
+广州 vs 江苏肯帝亚（01-01）,https://pul-tenm.gkykp.com/live/hd-zh-2-3941239.m3u8?txSecret=709dacaabcb31fd2fb0cb2fa297570de&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/hd-zh-2-3941239.m3u8?txSecret=7def8f9bbf6c2d886a13176736721166&txTime=6B38E0A8#https://pul-tenm.gkykp.com/live/hd-zh-2-3941239.m3u8?txSecret=5a02c5d3f559889e16d84d06f25b73b2&txTime=6B38DE50
+宁波町渥 vs 新疆伊力特（01-01）,https://pul-tenm.gkykp.com/live/hd-zh-2-3941240.m3u8?txSecret=1a4899088ff363be3b019d40745901cc&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/hd-zh-2-3941240.m3u8?txSecret=d0edb19c6987d6eaec9131bd09be4a51&txTime=6B38E0A8#https://pul-tenm.gkykp.com/live/hd-zh-2-3941240.m3u8?txSecret=34abfaf396e0aed062894d4aab557d30&txTime=6B38DE50
+青岛国信 vs 山西汾酒（01-01）,https://pul-tenm.gkykp.com/live/hd-zh-2-3941241.m3u8?txSecret=375a9a63c0b94faa75f7ffbb6eb53bda&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/hd-zh-2-3941241.m3u8?txSecret=bbfcc69685473c7157a015e7b95cd3ce&txTime=6B38E0A8#https://pul-tenm.gkykp.com/live/hd-zh-2-3941241.m3u8?txSecret=ac126d65be9b15bb52f169e361c08286&txTime=6B38DEC8
+上海久事 vs 北京北汽（01-01）,https://pul-tenm.gkykp.com/live/hd-zh-2-3941243.m3u8?txSecret=414db837da648909e0f6e5e9c4e36798&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/hd-zh-2-3941243.m3u8?txSecret=3b980a01625374bdfc1e2c8f330eb8b6&txTime=6B38E300#https://pul-tenm.gkykp.com/live/hd-zh-2-3941243.m3u8?txSecret=f4c8a7a26ea5f474a260be62f7f32f02&txTime=6B38DEC8
+山东高速 vs 浙江方兴渡（01-01）,https://pul-tenm.gkykp.com/live/hd-zh-2-3941242.m3u8?txSecret=553abc01031173c8eb9e633c7720fd28&txTime=6B38DF40#https://pul-tenm.gkykp.com/live/hd-zh-2-3941242.m3u8?txSecret=b034ad28da0e642e14e0a133fe3ecefe&txTime=6B38E0A8#https://pul-tenm.gkykp.com/live/hd-zh-2-3941242.m3u8?txSecret=57aa2fb685c0dd1439566e9b15f9052f&txTime=6B38DEC8
+利兹联 vs 埃弗顿（01-02 04:00）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_134418.m3u8
+卡利亚里 vs 热那亚（01-02 19:30）,https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/epl_cards/card_133319.m3u8
