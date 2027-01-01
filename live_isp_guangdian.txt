@@ -48,7 +48,6 @@ CCTV-17 农业农村,http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txi
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 温州新闻综合,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236599/1082207141.smil/index.m3u8?fmt=ts2hls
-温州经济科教,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236915/1247761878.smil/index.m3u8?fmt=ts2hls
 港台精选,#genre#
 凤凰中文台,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB翡翠台,http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
