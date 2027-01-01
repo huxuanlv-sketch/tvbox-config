@@ -632,11 +632,11 @@ def main():
             order, groups = parse_groups(txt)
         groups['英超赛程'] = epl_rows
         groups['88直播'] = baba_rows
-        final_order = ['中央台', '省台卫视台', '地方台', '海外台', '体育休闲台', '影视娱乐台', '英超赛程', '88直播']
-        # Preserve any unexpected extra groups at end (safety)
-        for g in order:
-            if g not in final_order:
-                final_order.append(g)
+        # Keep sports blocks pinned at the bottom; preserve all static/custom groups before them
+        custom_order = [g for g in order if g not in ('英超赛程', '88直播')]
+        if not custom_order:
+            custom_order = ['中央台', '省台卫视台', '地方台', '海外台', '体育休闲台', '影视娱乐台']
+        final_order = custom_order + ['英超赛程', '88直播']
         out_txt = dump_groups(final_order, groups)
         open(path, 'w', encoding='utf-8', newline='\n').write(out_txt)
         print(f'Wrote {path}: {len(final_order)} groups, {sum(len(groups[g]) for g in final_order)} total rows')
