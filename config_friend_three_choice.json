@@ -7,7 +7,7 @@
       "name": "豆瓣热播精选",
       "type": 3,
       "api": "csp_DoubanHot",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/jar/douban_hot.jar;md5;b81907df3a2945d5851ebe14eaae376e",
+      "jar": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@44c6d36b552f8de84bdc13cdc84109e4093178cf/jar/douban_hot.jar;md5;b81907df3a2945d5851ebe14eaae376e",
       "searchable": 1,
       "changeable": 1,
       "style": {
