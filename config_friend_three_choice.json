@@ -95,21 +95,21 @@
   "lives": [
     {
       "name": "电信官方源+精选频道",
-      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/live_isp_telecom.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/live_isp_telecom.txt",
       "type": 0,
-      "epg": "https://cdn.jsdmirror.com/gh/CCSH/IPTV@main/e.xml"
+      "epg": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/e.xml"
     },
     {
       "name": "移动官方源+精选频道",
-      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/live_isp_mobile.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/live_isp_mobile.txt",
       "type": 0,
-      "epg": "https://cdn.jsdmirror.com/gh/CCSH/IPTV@main/e.xml"
+      "epg": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/e.xml"
     },
     {
       "name": "广电官方源+精选频道",
-      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main/live_isp_guangdian.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/live_isp_guangdian.txt",
       "type": 0,
-      "epg": "https://cdn.jsdmirror.com/gh/CCSH/IPTV@main/e.xml"
+      "epg": "https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/e.xml"
     }
   ]
 }
