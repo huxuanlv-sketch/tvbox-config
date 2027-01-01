@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "干净点播+三网三选一直播(推荐)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@7e6a4723320a94326f5611ec76d6d5b52a6a75ff/config_three_isp_live.json"
+    },
+    {
+      "name": "原整合版(15点播源备用)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@2e7e711be8788105b5e06aff7d3bdd2fd930ce83/config_integrated.json"
+    }
+  ]
+}
