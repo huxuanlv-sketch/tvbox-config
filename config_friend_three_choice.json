@@ -1,7 +1,20 @@
 {
   "spider": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@c0c78965a049463d89b39ea8a2a0826157fb8e29/jar/anyi_all.jpg;md5;b829a1ea50de0af8c493a11f667b7a67",
-  "home": "比特",
+  "home": "DoubanHot",
   "sites": [
+    {
+      "key": "DoubanHot",
+      "name": "豆瓣热播精选",
+      "type": 3,
+      "api": "csp_DoubanHot",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/jar/douban_hot.jar;md5;a190589602b2a360cdcbb0d662108fa0",
+      "searchable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      }
+    },
     {
       "key": "比特",
       "name": "🥝比特精选(默认不卡)",
