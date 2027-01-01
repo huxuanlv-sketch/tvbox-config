@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "整合版(15点播源+3直播菜单)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@2e7e711be8788105b5e06aff7d3bdd2fd930ce83/config_integrated.json"
+    },
+    {
+      "name": "精选15源(稳定版备用)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@v1.0/config.json"
+    }
+  ]
+}
