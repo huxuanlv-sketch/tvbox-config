@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "干净点播(手动三选一直播·不串行)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@6b9d3c3fcf68c0e378f83a1e7c5e110841d45caf/config_three_isp_vod_only.json"
+    },
+    {
+      "name": "原整合版(15点播源备用)",
+      "url": "https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@2e7e711be8788105b5e06aff7d3bdd2fd930ce83/config_integrated.json"
+    }
+  ]
+}
