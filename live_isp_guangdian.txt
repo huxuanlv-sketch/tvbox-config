@@ -54,14 +54,17 @@ CETV-1 中国教育台（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLT
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233011/396328929.smil/index.m3u8?fmt=ts2hls
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-温州新闻综合,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236599/1082207141.smil/index.m3u8?fmt=ts2hls
+温州新闻综合,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236328/1/index.m3u8?fmt=ts2hls#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236599/1082207141.smil/index.m3u8?fmt=ts2hls
 杭州综合（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230497/index.m3u8
 杭州明珠（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230466/index.m3u8
 杭州生活（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230472/index.m3u8
 杭州影视（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230500/index.m3u8
 杭州青少体育（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230463/index.m3u8
+温州经济科技,http://live.wzqmt.com/wztv2/playlist.m3u8#https://live.wzqmt.com/wztv2/playlist.m3u8
+温州都市生活,http://live.wzqmt.com/wztv3/playlist.m3u8#https://live.wzqmt.com/wztv3/playlist.m3u8
+温州公共频道,http://live.wzqmt.com/wztv4/playlist.m3u8#https://live.wzqmt.com/wztv4/playlist.m3u8
 海外台,#genre#
-凤凰中文台,http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+凤凰中文台,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236260/index.m3u8#http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB翡翠台,http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB明珠台,http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 CGTN 英语新闻台,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master1080p.m3u8#https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
@@ -74,6 +77,7 @@ CGTN俄语台（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/8888888
 CGTN法语台（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235412/1/index.m3u8?fmt=ts2hls#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235412/682638554.smil/index.m3u8?fmt=ts2hls
 CGTN西班牙语台（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235414/1/index.m3u8?fmt=ts2hls#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235414/682652892.smil/index.m3u8?fmt=ts2hls
 CGTN阿拉伯语台（外部源）,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235408/1/index.m3u8?fmt=ts2hls#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235408/682134875.smil/index.m3u8?fmt=ts2hls
+凤凰资讯台,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236197/index.m3u8
 体育休闲台,#genre#
 CCTV16奥林匹克（外部源）,http://183.129.255.66:8480/hls/17/index.m3u8#http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
 风云足球（外部源）,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
