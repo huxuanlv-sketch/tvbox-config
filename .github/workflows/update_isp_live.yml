@@ -1,0 +1,59 @@
+name: Update ISP 88 & EPL Live Groups
+
+on:
+  schedule:
+    # Every 3 hours (off-peak minute) - keeps 88 long-lived streams fresh well within their ~24h TTL
+    - cron: '13 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-isp-live
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python deps
+        run: pip install --quiet requests pillow
+
+      - name: Ensure ffmpeg and Chinese font
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          if ! fc-list :lang=zh | grep -q .; then
+            sudo apt-get update && sudo apt-get install -y fonts-wqy-microhei
+          fi
+
+      - name: Refresh sports groups
+        run: python -u scripts/update_isp_live.py --mode sports-only
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add live_isp_telecom.txt live_isp_mobile.txt live_isp_guangdian.txt epl_cards/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh 88 live and EPL schedule cards (auto)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "Push failed after retries"
+          exit 1
