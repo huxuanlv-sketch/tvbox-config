@@ -22,7 +22,9 @@ from urllib.parse import unquote
 import requests
 
 BASE_HOST = 'https://www.88kanqiu.bar'
-CDN_BASE = 'https://cdn.jsdmirror.com/gh/huxuanlv-sketch/tvbox-config@main'
+# gh-proxy.com caches @main/raw branch URLs for only 60s (vs 12-24h on jsDelivr @main),
+# so both live txt and newly generated schedule cards propagate within ~1 minute.
+CDN_BASE = 'https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main'
 PC_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 
@@ -248,7 +250,9 @@ def fetch_cat(s, cid, retries=2):
     return []
 
 
-def get_long_links(s, gid, min_life_h=18.0):
+def get_long_links(s, gid, min_life_h=30.0):
+    # TVBox live playlist OkGo cache TTL is 1 day by default; picking >=48h (or >=30h) remaining
+    # txTime life ensures streams survive a full 24h playlist refresh cycle plus cloud update lag.
     now = time.time()
     try:
         rj = s.get(
@@ -281,10 +285,32 @@ def get_long_links(s, gid, min_life_h=18.0):
             life_h = (int(mt.group(1), 16) - now) / 3600.0
             if life_h >= min_life_h:
                 seen.add(real)
-                cands.append(real)
-        # Prefer Chinese commentary first (hd-zh / _zh / gqzm)
-        cands.sort(key=lambda u: (0 if ('hd-zh' in u or '_zh' in u or 'gqzm' in u) else (1 if 'hd-en' in u else 2)))
-        to_probe = cands[:6]
+                cands.append((real, life_h))
+        # Fallback floor (22h) only if fewer than 2 long-lived candidates exist
+        if len(cands) < 2:
+            for lk in links:
+                if lk.get('shareLock', 0) != 0:
+                    continue
+                u = lk.get('url', '')
+                if 'm3u8.html?url=' not in u:
+                    continue
+                real = unquote(u.split('?url=', 1)[1].split('#', 1)[0])
+                if not real.startswith('http') or real in seen:
+                    continue
+                mt = re.search(r'txTime=([0-9A-Fa-f]+)', real)
+                if not mt or 'txSecret' not in real:
+                    continue
+                life_h = (int(mt.group(1), 16) - now) / 3600.0
+                if life_h >= 22.0:
+                    seen.add(real)
+                    cands.append((real, life_h))
+
+        def lang_rank(u):
+            return 0 if ('hd-zh' in u or '_zh' in u or 'gqzm' in u) else (1 if 'hd-en' in u else 2)
+
+        # Bucket 0: >=48h life first; within same bucket prefer Chinese audio then longest life
+        cands.sort(key=lambda t: (0 if t[1] >= 48.0 else 1, lang_rank(t[0]), -t[1]))
+        to_probe = [t[0] for t in cands[:8]]
         # Probe in parallel and preserve priority order in results
         ordered_alive = []
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
