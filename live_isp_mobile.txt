@@ -70,23 +70,27 @@ CCTV16奥林匹克,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221
 浙江影视娱乐（外部源）,https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
 风云音乐（外部源）,http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 英超赛程,#genre#
-利兹联 vs 埃弗顿（01-02 04:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134418.m3u8
 布莱顿 vs 曼联（01-02 20:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134419.m3u8
-布伦特福德 vs 水晶宫（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134421.m3u8
-利物浦 vs 考文垂（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134422.m3u8
-诺丁汉森林 vs 富勒姆（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134423.m3u8
-桑德兰 vs 赫尔城（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134424.m3u8
 阿森纳 vs 伊普斯维奇（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134420.m3u8
+桑德兰 vs 赫尔城（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134424.m3u8
+诺丁汉森林 vs 富勒姆（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134423.m3u8
+利物浦 vs 考文垂（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134422.m3u8
+布伦特福德 vs 水晶宫（01-02 23:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134421.m3u8
 伯恩茅斯 vs 阿斯顿维拉（01-03 01:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134425.m3u8
 切尔西 vs 纽卡斯尔（01-03 22:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134426.m3u8
 曼城 vs 热刺（01-04 00:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134427.m3u8
-布莱顿 vs 伯恩茅斯（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134970.m3u8
-诺丁汉森林 vs 赫尔城（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134972.m3u8
-埃弗顿 vs 阿斯顿维拉（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134971.m3u8
 阿森纳 vs 布伦特福德（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134969.m3u8
+布莱顿 vs 伯恩茅斯（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134970.m3u8
+埃弗顿 vs 阿斯顿维拉（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134971.m3u8
+诺丁汉森林 vs 赫尔城（01-06 03:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134972.m3u8
+桑德兰 vs 利物浦（01-06 04:15）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134973.m3u8
 88直播,#genre#
-利兹联 vs 埃弗顿（01-02 04:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134418.m3u8
+活塞 vs 魔术（01-02）,https://pulltx-new.bldoll.com/live/sd-6wXrYB3b3VM23H4v4n.m3u8?txSecret=2fdfdde8b8453522337fddada2d5ffc8&txTime=6B3D89E0
+猛龙 vs 快船（01-02）,https://pulltx-new.bldoll.com/live/sd-6wXrYB3at8TL4n1ZBL.m3u8?txSecret=e4b9d4636b1e73449d27bd1eb309e425&txTime=6B3D89E0
+雄鹿 vs 76人（01-02）,https://pulltx-new.bldoll.com/live/sd-6wXrYB3at6FrCJBe2S.m3u8?txSecret=6721273b56527f6ea0dccb28d8f5a014&txTime=6B3D8FDD
+火箭 vs 独行侠（01-02）,https://pulltx-new.bldoll.com/live/sd-6wXrYB3atCrHojfPV8.m3u8?txSecret=3149f10823451ae9836b3b930f267e8c&txTime=6B3D970A
 卡利亚里 vs 热那亚（01-02 19:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_133319.m3u8
 布莱顿 vs 曼联（01-02 20:30）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_134419.m3u8
 巴列卡诺 vs 马竞（01-02 21:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_133923.m3u8
 都灵 vs 威尼斯（01-02 22:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_133320.m3u8
+佛罗伦萨 vs 拉齐奥（01-02 22:00）,https://gh-proxy.com/https://raw.githubusercontent.com/huxuanlv-sketch/tvbox-config/main/epl_cards/card_133321.m3u8
