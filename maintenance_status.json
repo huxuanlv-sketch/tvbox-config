@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2027-01-01T06:48:20.860663+00:00",
+  "run_at_utc": "2027-01-02T06:00:00.580799+00:00",
   "vod": {
     "demoted": [],
     "promoted": [],
@@ -11,5 +11,5 @@
     "skipped": true,
     "reason": "overseas_runner_keep_curated_live"
   },
-  "elapsed_seconds": 41.2
+  "elapsed_seconds": 65.8
 }
